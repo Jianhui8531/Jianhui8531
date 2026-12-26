@@ -1,7 +1,7 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Jian Hui
 =================================================================================================================================
 
-A first-year Computer Science (Network and Security) student
+A second-year Computer Science (Network and Security) student
 
 * 🌍  I'm based in Seri Kembangan, Selangor
 * ✉️  You can contact me at [jianhuichew123@gmail.com](mailto:jianhuichew123@gmail.com)
